@@ -2,7 +2,7 @@
 
 **Convert Mixed in Key hot cues to Serato format for djay and Serato DJ**
 
-CuePorter is a macOS app that batch-converts Mixed in Key cue points into native Serato Markers2 tags, so your hot cues show up automatically in djay and Serato DJ—no need to manually load each track in Serato.
+CuePorter is a macOS app that batch-converts Mixed in Key cue points into native Serato Markers2 tags, so your hot cues show up automatically in djay and Serato DJ, with no need to manually load each track in Serato.
 
 ![CuePorter ScreenShot](https://files.catbox.moe/g02kvm.png)
 ## Features
