@@ -27,7 +27,7 @@ CuePorter is a macOS app that batch-converts Mixed in Key cue points into native
 1. Download the latest `CuePorter-macOS.zip` from [Releases](../../releases)
 2. Unzip and move `CuePorter.app` to your Applications folder
 3. **First time:** Right-click → **Open** to bypass Gatekeeper (the app isn't code-signed)
-4. If that fails, they can go to  
+4. If that fails, you can go to  
    System Settings → Privacy & Security → Security,  
    and click Open Anyway next to the “CuePorter” warning.
 5. After that, double-click normally
@@ -97,10 +97,6 @@ MIT License – see [LICENSE](LICENSE) for details.
 ## Contributing
 
 Issues and pull requests welcome! If you encounter a bug or have a feature request, please open an issue.
-
-## Support
-
-If CuePorter saved you time or improved your workflow, you can support development with a tip on Ko-fi: [ko-fi.com/janvier_](https://ko-fi.com/janvier_).
 
 ---
 
